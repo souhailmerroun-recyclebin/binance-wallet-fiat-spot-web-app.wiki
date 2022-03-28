@@ -1,7 +1,5 @@
 ## Development
 
-`npm install`
-
-`npm start`
+`docker-compose -f docker-compose.dev.yml up`
 
 ## Production
